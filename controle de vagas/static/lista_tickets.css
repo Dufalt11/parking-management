@@ -1,0 +1,6 @@
+body{
+    margin: 0; /* remove as margens padrão do navegador */
+  height: 100vh; /* altura total da tela */
+  background-image: url('sky.webp');
+  background-size: cover; /* cobre todo o body */
+}

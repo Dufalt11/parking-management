@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Estacionamento</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'app.css')  }}">
+  </head>
+
+  
+  <body>
+    <div id="butao_gerar">
+      <h1> BEM VINDO AO ESTACIONAMENTO PICA-PAU</h1>
+      <a type="button"  href="/tickets" class="btn btn-secondary btn-lg" id = "bt_tt">Pegue seu ticket</a>
+    </div>
+    <div id="butao_pagar">
+       <a type="button"  href="/tickets/pay" class="btn btn-secondary btn-lg" id= "bt_pg" >Realizar o pagamento</a>
+    </div>
+    
+     
+   
+
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
